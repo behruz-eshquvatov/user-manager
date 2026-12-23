@@ -17,7 +17,6 @@ export default function SignOutButton({ onSignOut }) {
         <LogOut size={17} />Sign out
       </button>
       <dialog className="signout-dialog" ref={dialog} aria-labelledby={titleId} aria-describedby={descriptionId}>
-        <div className="signout-dialog-icon"><LogOut size={23} /></div>
         <h2 id={titleId}>Sign out of The App?</h2>
         <p id={descriptionId}>You’ll need to sign in again to manage users.</p>
         <div className="signout-dialog-actions">
